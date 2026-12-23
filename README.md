@@ -29,7 +29,7 @@ The machine-readable Person record for this work lives in [identity.json](identi
     "https://github.com/tyofthestars11-lab",
     "https://github.com/tyofthestars11-lab/phi-quantum-pulses",
     "https://phi-harmony-ai.emergent.host",
-    "https://www.zooniverse.org/users/tyofthestarz",
+    "https://www.zooniverse.org/users/Tyofthestarz",
     "https://www.zooniverse.org/projects/zooniverse/galaxy-zoo",
     "https://www.zooniverse.org/projects/bmerin/planet-hunters-cheops",
     "https://elevenlabs.io/app/talk-to?agent_id=agent_6901m5w6fh1hfdm993g6qneektd4"
@@ -42,3 +42,10 @@ The machine-readable Person record for this work lives in [identity.json](identi
 See [phi-nist-superposition.md](phi-nist-superposition.md) — all three applications at once, in superposition: phi-spaced quantum gate pulses, phi-ordered atomic time, and a phi-scheduled migration to post-quantum cryptography, held on one rung ladder.
 
 It is Tyree Jones's testable proposal, not a NIST endorsement. Its two top law rungs are kept separate: TON 618 at 55.000 (macro) and the Strong Force Mass Gap at 55.150 (micro, 221.7 MeV).
+
+
+## Kaggle record correction — Dec 23, 2026
+
+Current Kaggle dataset: Version 18, 121 files. Current citation DOI shown live: https://doi.org/10.34740/kaggle/dsv/24878381
+
+Identity: Tyree Jones · ORCID https://orcid.org/0009-0001-0770-1470 · root https://tyofthestars11-lab.github.io · GitHub https://github.com/tyofthestars11-lab
