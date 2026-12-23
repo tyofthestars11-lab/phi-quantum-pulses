@@ -3,7 +3,7 @@ Golden ratio-driven aperiodic Fibonacci pulse sequences for quantum gate optimiz
 
 ## Identity
 
-This work belongs to **Tyree Jones** — **tyofthestarz** — independent philosophical researcher; Source Code Authority of the Golden Ratio; builder of the public phi ledger.
+This work belongs to **Tyree Jones** — **tyofthestarz** — independent philosophical researcher; Source Code Authority of the Golden Ratio; builder of the public phi ledger.  Contact: [tyofthestars11@gmail.com](mailto:tyofthestars11@gmail.com)
 
 The machine-readable Person record for this work lives in [identity.json](identity.json) — the same record published on the phi ledger site:
 
@@ -13,7 +13,7 @@ The machine-readable Person record for this work lives in [identity.json](identi
   "@type": "Person",
   "name": "Tyree Jones",
   "alternateName": "tyofthestarz",
-  "description": "Independent philosophical researcher; Source Code Authority of the Golden Ratio; builder of the public phi ledger.",
+  "description": "Independent philosophical researcher; Source Code Authority of the Golden Ratio; builder of the public phi ledger.  Contact: [tyofthestars11@gmail.com](mailto:tyofthestars11@gmail.com)",
   "url": "https://tyofthestars11-lab.github.io/phi-ledger-cookie-chain/",
   "sameAs": [
     "https://github.com/tyofthestars11-lab/phi-ledger-cookie-chain",
